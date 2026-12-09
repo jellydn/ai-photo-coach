@@ -11,6 +11,15 @@
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
+"@babel/code-frame@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.17.tgz#3a627119ecce63a24a9c2aca5eec7255365bbfed"
+  integrity sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==
+  dependencies:
+    "@babel/helper-validator-identifier" "^7.29.17"
+    js-tokens "^4.0.0"
+    picocolors "^1.1.1"
+
 "@babel/code-frame@^7.29.7":
   version "7.29.7"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.7.tgz#f2fbbfea87c44a21590ec515b778b2c26d8866e7"
@@ -66,6 +75,17 @@
     "@jridgewell/trace-mapping" "^0.3.28"
     jsesc "^3.0.2"
 
+"@babel/generator@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.17.tgz#8eadeacf2f1225c736a1da261bcb8d627ddbe7d7"
+  integrity sha512-xjNUVINWex7s4U0vESYwa8ChCBnmvhCQ6nkAdnhM8WYPlhXvU9D9fPurOSYQLV4FwcNXacDkN/MWIPNHsTI2OA==
+  dependencies:
+    "@babel/parser" "^7.29.17"
+    "@babel/types" "^7.29.17"
+    "@jridgewell/gen-mapping" "^0.3.12"
+    "@jridgewell/trace-mapping" "^0.3.28"
+    jsesc "^3.0.2"
+
 "@babel/generator@^7.29.7":
   version "7.29.7"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.7.tgz#cca0b8827e6bcf3ba176788e7f3b180ad6db2fa3"
@@ -90,6 +110,13 @@
   integrity sha512-OoK6239jHPuSQOoS0kfTVKn0b/rVTk0seKq4Gd2UMLtmOVLjDC0ki3e+c90Trqv2gMfvJFqkiljrr568+qddiw==
   dependencies:
     "@babel/types" "^7.29.7"
+
+"@babel/helper-annotate-as-pure@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/helper-annotate-as-pure/-/helper-annotate-as-pure-7.29.17.tgz#722b654f1058370769774dc655d735c1bade6115"
+  integrity sha512-fvR+p3NNtZADSaekH7R5hVcv8uv0kDCXWlro7XVlH867QOLHs+u1e6NVcmCX7TUJNL9nqIVwNcz0Um3Glo0niQ==
+  dependencies:
+    "@babel/types" "^7.29.17"
 
 "@babel/helper-compilation-targets@^7.28.6", "@babel/helper-compilation-targets@^7.29.7":
   version "7.29.7"
@@ -146,6 +173,15 @@
     regexpu-core "^6.3.1"
     semver "^6.3.1"
 
+"@babel/helper-create-regexp-features-plugin@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/helper-create-regexp-features-plugin/-/helper-create-regexp-features-plugin-7.29.17.tgz#abc613552453cc0c74a8db5d113696bd4e7ebfa2"
+  integrity sha512-SjOQHRXd37vQXhvtfmWO84qZvqZtr193/5Lq2s+4rMuoXylhwt1WYylTaeI4x9Oy5NTVKWCMvN+KrtOf+ok8TQ==
+  dependencies:
+    "@babel/helper-annotate-as-pure" "^7.29.17"
+    regexpu-core "^6.5.4"
+    semver "^6.3.1"
+
 "@babel/helper-define-polyfill-provider@^0.6.5", "@babel/helper-define-polyfill-provider@^0.6.8":
   version "0.6.8"
   resolved "https://registry.npmjs.org/@babel/helper-define-polyfill-provider/-/helper-define-polyfill-provider-0.6.8.tgz"
@@ -161,6 +197,11 @@
   version "7.28.0"
   resolved "https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.28.0.tgz"
   integrity sha512-+W6cISkXFa1jXsDEdYA8HeevQT/FULhxzR99pxphltZcVaugps53THCeiWA8SguxxpSp3gKPiuYfSWopkLQ4hw==
+
+"@babel/helper-globals@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/helper-globals/-/helper-globals-7.29.17.tgz#6bbfd1baba66b70e212dfd23cfe960783e3d3ed6"
+  integrity sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKEZOtZPJ86lpA4GBdb/o0dShjC+Awf7v74/+84KIL1RiJ4TOJj6gU+A==
 
 "@babel/helper-globals@^7.29.7":
   version "7.29.7"
@@ -241,6 +282,11 @@
   resolved "https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.28.6.tgz"
   integrity sha512-S9gzZ/bz83GRysI7gAD4wPT/AI3uCnY+9xn+Mx/KPs2JwHJIz1W8PZkg2cqyt3RNOBM8ejcXhV6y8Og7ly/Dug==
 
+"@babel/helper-plugin-utils@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.17.tgz#234b16c36cbb85638e029ffd631e169b076d9e74"
+  integrity sha512-pdztM6tDPJu52CYy07frAD1XpDAvndtxPhPyehcarNv5Pyq5hutWmTVXd0XIPaI749vUIJ+vxG6KYWoVExn+lg==
+
 "@babel/helper-remap-async-to-generator@^7.27.1":
   version "7.27.1"
   resolved "https://registry.npmjs.org/@babel/helper-remap-async-to-generator/-/helper-remap-async-to-generator-7.27.1.tgz"
@@ -298,10 +344,20 @@
   resolved "https://registry.yarnpkg.com/@babel/helper-string-parser/-/helper-string-parser-7.29.7.tgz#7f0871d99824d23137d60f86fcf6130fd5a1b51f"
   integrity sha512-Pb5ijPrZ89GDH8223L4UP8i6QApWxs04RbPQJTeWDV0/keR2E36MeKnyr6LYmUUvqRRI+Iv87SuF1W6ErINzYw==
 
+"@babel/helper-string-parser@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/helper-string-parser/-/helper-string-parser-7.29.17.tgz#40e970a3a3572455bb176a51fe27f2deb5c34b8f"
+  integrity sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==
+
 "@babel/helper-validator-identifier@^7.28.5", "@babel/helper-validator-identifier@^7.29.7":
   version "7.29.7"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.7.tgz#bd87084ced0c796ec46bda492de6e83d29e89fc2"
   integrity sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==
+
+"@babel/helper-validator-identifier@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz#56bfa9aac96451af5d97f6bb58740d822078f51e"
+  integrity sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==
 
 "@babel/helper-validator-option@^7.27.1", "@babel/helper-validator-option@^7.29.7":
   version "7.29.7"
@@ -340,6 +396,13 @@
   integrity sha512-4GgRzy/+fsBa72/RZVJmGKPmZu9Byn8o4MoLpmNe1m8ZfYnz5emHLQz3U4gLud6Zwl0RZIcgiLD7Uq7ySFuDLA==
   dependencies:
     "@babel/types" "^7.29.0"
+
+"@babel/parser@^7.29.17", "@babel/parser@^7.29.18", "@babel/parser@^7.29.9":
+  version "7.29.18"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.18.tgz#206f34b823f2fe4f4d4b14bd4e65690bf76e44fb"
+  integrity sha512-4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==
+  dependencies:
+    "@babel/types" "^7.29.18"
 
 "@babel/parser@^7.29.7":
   version "7.29.7"
@@ -1149,6 +1212,14 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.29.7"
 
+"@babel/plugin-transform-unicode-property-regex@^7.25.9":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-property-regex/-/plugin-transform-unicode-property-regex-7.29.17.tgz#db13e6cd1f59fa3ea2d294cb8df41e39d9a47b84"
+  integrity sha512-EOLDjq6FzuPVbfoJO2ad9PmegP5lfJ/O6Fi3l2ZK4qaUZeIaz6Qas51w3CMTYcZrZMnOuhNFGdr3J90qUBlxgQ==
+  dependencies:
+    "@babel/helper-create-regexp-features-plugin" "^7.29.17"
+    "@babel/helper-plugin-utils" "^7.29.17"
+
 "@babel/plugin-transform-unicode-property-regex@^7.29.7":
   version "7.29.7"
   resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-property-regex/-/plugin-transform-unicode-property-regex-7.29.7.tgz#44444afc73768c2190fac4d95f7716817b7f204a"
@@ -1292,6 +1363,15 @@
     "@babel/parser" "^7.29.7"
     "@babel/types" "^7.29.7"
 
+"@babel/template@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/template/-/template-7.29.17.tgz#1c6637fff5dadaa4fab9580880b34580f4908f96"
+  integrity sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==
+  dependencies:
+    "@babel/code-frame" "^7.29.17"
+    "@babel/parser" "^7.29.17"
+    "@babel/types" "^7.29.17"
+
 "@babel/traverse@^7.27.1", "@babel/traverse@^7.28.5", "@babel/traverse@^7.28.6", "@babel/traverse@^7.29.0":
   version "7.29.0"
   resolved "https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.0.tgz"
@@ -1303,6 +1383,19 @@
     "@babel/parser" "^7.29.0"
     "@babel/template" "^7.28.6"
     "@babel/types" "^7.29.0"
+    debug "^4.3.1"
+
+"@babel/traverse@^7.29.10":
+  version "7.29.18"
+  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.29.18.tgz#b9d69864e44d51e635b85052689273b89d159821"
+  integrity sha512-4d9bEGBJqWmJAih7+fkSQQIzcnmzhXhk4Y7s3iBNj+EMBN/IkmX//3wa0HG0hH4vzf0oJfbqg0FWCmVn7rTFAQ==
+  dependencies:
+    "@babel/code-frame" "^7.29.17"
+    "@babel/generator" "^7.29.17"
+    "@babel/helper-globals" "^7.29.17"
+    "@babel/parser" "^7.29.18"
+    "@babel/template" "^7.29.17"
+    "@babel/types" "^7.29.18"
     debug "^4.3.1"
 
 "@babel/traverse@^7.29.7":
@@ -1333,6 +1426,14 @@
   dependencies:
     "@babel/helper-string-parser" "^7.29.7"
     "@babel/helper-validator-identifier" "^7.29.7"
+
+"@babel/types@^7.29.17", "@babel/types@^7.29.18":
+  version "7.29.18"
+  resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.18.tgz#a00bedd2847e7daa2ad3195b43bd7bbccc3313e2"
+  integrity sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==
+  dependencies:
+    "@babel/helper-string-parser" "^7.29.17"
+    "@babel/helper-validator-identifier" "^7.29.17"
 
 "@bcoe/v8-coverage@^0.2.3":
   version "0.2.3"
@@ -2107,13 +2208,13 @@
     "@babel/traverse" "^7.29.0"
     "@react-native/codegen" "0.85.2"
 
-"@react-native/babel-plugin-codegen@0.87.1":
-  version "0.87.1"
-  resolved "https://registry.yarnpkg.com/@react-native/babel-plugin-codegen/-/babel-plugin-codegen-0.87.1.tgz#2b52e794e9caf22d8a3c2ad6ca1f2239406a4a5f"
-  integrity sha512-DfnyLAHG7jH4pqeID7ib6AeD6gG8T+KvM3c/w/yEa5ONkfRcHvTC8JMIRdhUqs4ruA+8xbYcNVQzewYRCPm1Xw==
+"@react-native/babel-plugin-codegen@0.89.0":
+  version "0.89.0"
+  resolved "https://registry.yarnpkg.com/@react-native/babel-plugin-codegen/-/babel-plugin-codegen-0.89.0.tgz#a7beca55a2820caa2f394e679397e97afad37360"
+  integrity sha512-QO689+qOiaFNjmOiqPR2FIZlFxZm1Ie0FKECCvDyof8b05d8M0ZFylyLx0W0re+iZFGXjfyonNVPAgWuEhi6GQ==
   dependencies:
-    "@babel/traverse" "^7.29.0"
-    "@react-native/codegen" "0.87.1"
+    "@babel/traverse" "^7.29.10"
+    "@react-native/codegen" "0.89.0"
 
 "@react-native/babel-preset@0.85.2":
   version "0.85.2"
@@ -2154,10 +2255,10 @@
     babel-plugin-transform-flow-enums "^0.0.2"
     react-refresh "^0.14.0"
 
-"@react-native/babel-preset@0.87.1":
-  version "0.87.1"
-  resolved "https://registry.yarnpkg.com/@react-native/babel-preset/-/babel-preset-0.87.1.tgz#72f2d38c854e9f0181a74db5810bd570624e0c41"
-  integrity sha512-EN1oo8IqsJgq++na/buq6hYsdZJY5A8+URohSA620eGz5a+322WOAcBuvcYZTeovYwR2NegvpPk5h+QVk8iUMw==
+"@react-native/babel-preset@0.89.0":
+  version "0.89.0"
+  resolved "https://registry.yarnpkg.com/@react-native/babel-preset/-/babel-preset-0.89.0.tgz#bb55a2cd12d351e78306cfd08978a1dcb2b62695"
+  integrity sha512-Fgk/gI1aDJu9EBqllWL8iDgLmEUZ2pXKxf34X1mxRnzly15hTDpufmH6rPdJ7UrCGuiaWdnH0i5EnLlVY6udiw==
   dependencies:
     "@babel/core" "^7.25.2"
     "@babel/plugin-proposal-export-default-from" "^7.24.7"
@@ -2172,25 +2273,21 @@
     "@babel/plugin-transform-classes" "^7.25.4"
     "@babel/plugin-transform-destructuring" "^7.24.8"
     "@babel/plugin-transform-flow-strip-types" "^7.25.2"
-    "@babel/plugin-transform-for-of" "^7.24.7"
     "@babel/plugin-transform-modules-commonjs" "^7.24.8"
     "@babel/plugin-transform-named-capturing-groups-regex" "^7.24.7"
-    "@babel/plugin-transform-nullish-coalescing-operator" "^7.24.7"
-    "@babel/plugin-transform-optional-catch-binding" "^7.24.7"
-    "@babel/plugin-transform-optional-chaining" "^7.24.8"
     "@babel/plugin-transform-private-methods" "^7.24.7"
     "@babel/plugin-transform-private-property-in-object" "^7.24.7"
     "@babel/plugin-transform-react-display-name" "^7.24.7"
     "@babel/plugin-transform-react-jsx" "^7.25.2"
     "@babel/plugin-transform-react-jsx-self" "^7.24.7"
     "@babel/plugin-transform-react-jsx-source" "^7.24.7"
-    "@babel/plugin-transform-regenerator" "^7.24.7"
     "@babel/plugin-transform-runtime" "^7.24.7"
     "@babel/plugin-transform-typescript" "^7.25.2"
+    "@babel/plugin-transform-unicode-property-regex" "^7.25.9"
     "@babel/plugin-transform-unicode-regex" "^7.24.7"
-    "@react-native/babel-plugin-codegen" "0.87.1"
-    babel-plugin-syntax-hermes-parser "0.36.1"
+    "@react-native/babel-plugin-codegen" "0.89.0"
     babel-plugin-transform-flow-enums "^0.0.2"
+    flow-parser "0.336.0"
     react-refresh "^0.14.0"
 
 "@react-native/codegen@0.85.2":
@@ -2206,14 +2303,14 @@
     tinyglobby "^0.2.15"
     yargs "^17.6.2"
 
-"@react-native/codegen@0.87.1":
-  version "0.87.1"
-  resolved "https://registry.yarnpkg.com/@react-native/codegen/-/codegen-0.87.1.tgz#2069ff2c179969e64c6cb994ba4a6493ece1b6e3"
-  integrity sha512-qbaqEdlUfj2vRgvWTpMoNgHnEqAhAYJLUrpGkb0WC9n0kdtqUvgigpz4bDktZwolM9BemXwgGFgyiAnbs3t0xw==
+"@react-native/codegen@0.89.0":
+  version "0.89.0"
+  resolved "https://registry.yarnpkg.com/@react-native/codegen/-/codegen-0.89.0.tgz#4c8018a41d3be4d2dcfbf053779441adfb7f6003"
+  integrity sha512-lPtetWm+kLmwEsag+W+7SK2tuGcAGVAA6eFRi4m/iKJU1aoMoOqiqYtOtaie9M2XtFcCoUag7br8okAFmx6jLw==
   dependencies:
     "@babel/core" "^7.25.2"
-    "@babel/parser" "^7.29.0"
-    hermes-parser "0.36.1"
+    "@babel/parser" "^7.29.9"
+    flow-parser "0.336.0"
     invariant "^2.2.4"
     nullthrows "^1.1.1"
     tinyglobby "^0.2.15"
@@ -2995,13 +3092,6 @@ babel-plugin-syntax-hermes-parser@0.33.3:
   integrity sha512-/Z9xYdaJ1lC0pT9do6TqCqhOSLfZ5Ot8D5za1p+feEfWYupCOfGbhhEXN9r2ZgJtDNUNRw/Z+T2CvAGKBqtqWA==
   dependencies:
     hermes-parser "0.33.3"
-
-babel-plugin-syntax-hermes-parser@0.36.1:
-  version "0.36.1"
-  resolved "https://registry.yarnpkg.com/babel-plugin-syntax-hermes-parser/-/babel-plugin-syntax-hermes-parser-0.36.1.tgz#970277618fbec67b400bf8b01e4f61ba96ef5a40"
-  integrity sha512-ycduwJbvdvIMmVvlAZqGggS+pm5Eu4Bk9pcV9Sm2Z4PJNRVsKkv0g7vHj+LeuC1gHTeF67sJXFOq61IlqCa2hA==
-  dependencies:
-    hermes-parser "0.36.1"
 
 babel-plugin-transform-flow-enums@^0.0.2:
   version "0.0.2"
@@ -4139,6 +4229,18 @@ flow-enums-runtime@^0.0.6:
   resolved "https://registry.npmjs.org/flow-enums-runtime/-/flow-enums-runtime-0.0.6.tgz"
   integrity sha512-3PYnM29RFXwvAN6Pc/scUfkI7RwhQ/xqyLUyPNlXUp9S40zI8nup9tUSrTLSVnWGBN38FNiGWbwZOB6uR4OGdw==
 
+flow-estree@0.336.0:
+  version "0.336.0"
+  resolved "https://registry.yarnpkg.com/flow-estree/-/flow-estree-0.336.0.tgz#e9e90c68ac69b078b2d167588e47a11e5d240d86"
+  integrity sha512-0VaGWHJourzh88otU5bVJ4Z/oIsD+R6yaeR0Q8t8dezsKQI/RLi5m3fNzkiLYLhJ+YwM3JRSKlOqGplOI5Yo3w==
+
+flow-parser@0.336.0:
+  version "0.336.0"
+  resolved "https://registry.yarnpkg.com/flow-parser/-/flow-parser-0.336.0.tgz#5c34f8a97edfa241d3e71c7a1dcd99a56b1cc2bc"
+  integrity sha512-O8QvQf/B3rBF+eagcc9/WMAjfJoaKckdgSd8PT/qvMIIe4ZjVKrSqV5SDnRFAKY0VrE8r5C4ADYgvYhmwkWADA==
+  dependencies:
+    flow-estree "0.336.0"
+
 for-each@^0.3.3, for-each@^0.3.5:
   version "0.3.5"
   resolved "https://registry.npmjs.org/for-each/-/for-each-0.3.5.tgz"
@@ -4362,11 +4464,6 @@ hermes-estree@0.35.0:
   resolved "https://registry.npmjs.org/hermes-estree/-/hermes-estree-0.35.0.tgz"
   integrity sha512-xVx5Opwy8Oo1I5yGpVRhCvWL/iV3M+ylksSKVNlxxD90cpDpR/AR1jLYqK8HWihm065a6UI3HeyAmYzwS8NOOg==
 
-hermes-estree@0.36.1:
-  version "0.36.1"
-  resolved "https://registry.yarnpkg.com/hermes-estree/-/hermes-estree-0.36.1.tgz#71368d9e78238728e11ef1f458a8921d0564a572"
-  integrity sha512-guv1nQ6IJ7S83NRFPWc3SA7IBZrdNC9kapwOq6uXvF4wP+sDCgjzQbKPCoyYmoyZRzztF/n/c36l/rccCZSiCw==
-
 hermes-parser@0.33.3:
   version "0.33.3"
   resolved "https://registry.npmjs.org/hermes-parser/-/hermes-parser-0.33.3.tgz"
@@ -4380,13 +4477,6 @@ hermes-parser@0.35.0:
   integrity sha512-9JLjeHxBx8T4CAsydZR49PNZUaix+WpQJwu9p2010lu+7Kwl6D/7wYFFJxoz+aXkaaClp9Zfg6W6/zVlSJORaA==
   dependencies:
     hermes-estree "0.35.0"
-
-hermes-parser@0.36.1:
-  version "0.36.1"
-  resolved "https://registry.yarnpkg.com/hermes-parser/-/hermes-parser-0.36.1.tgz#f619b9f99bf34e80fb6f7024b1c62944d2beb14a"
-  integrity sha512-GApNk4zLHi2UWoWZZkx7LNCOSzLSc5lB55pZ/PhK7ycFeg7u5LcF88p/WbpIi1XUDtE0MpHE3uRR3u3KB7TjSQ==
-  dependencies:
-    hermes-estree "0.36.1"
 
 hermes-parser@^0.25.1:
   version "0.25.1"
@@ -6367,10 +6457,22 @@ regenerate-unicode-properties@^10.2.2:
   dependencies:
     regenerate "^1.4.2"
 
+regenerate-unicode-properties@^10.3.0:
+  version "10.3.0"
+  resolved "https://registry.yarnpkg.com/regenerate-unicode-properties/-/regenerate-unicode-properties-10.3.0.tgz#73981205a914f7ce12e9518f6c073119e46f3b7c"
+  integrity sha512-9ns8odR8e9q3otKeHj3DE80jZYKg6zVeZKE+zQmRKXFoVUcuiTGeO6iusDhPRoIQQPVPRvH+SfBhrTud4eczuw==
+  dependencies:
+    regenerate "^1.4.2"
+
 regenerate@^1.4.2:
   version "1.4.2"
   resolved "https://registry.yarnpkg.com/regenerate/-/regenerate-1.4.2.tgz#b9346d8827e8f5a32f7ba29637d398b69014848a"
   integrity sha512-zrceR/XhGYU/d/opr2EKO7aRHUeiBI8qjtfHqADTwZd6Szfy16la6kqD0MIUs5z5hx6AaKa+PixpPrR289+I0A==
+
+regenerate@^1.5.0:
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/regenerate/-/regenerate-1.5.0.tgz#d84f6e20e9990aa2d381fd28a7674f5d707049a3"
+  integrity sha512-1s+CxXjJ71i7LNVy8nYwg47XV4y6lAnOEhsMtSKq3WpmPfhl9LuKlTqKIn/3yUpE8lBz+W+TT88Bxyhnr0U4yw==
 
 regenerator-runtime@^0.13.2:
   version "0.13.11"
@@ -6401,6 +6503,18 @@ regexpu-core@^6.3.1:
     unicode-match-property-ecmascript "^2.0.0"
     unicode-match-property-value-ecmascript "^2.2.1"
 
+regexpu-core@^6.5.4:
+  version "6.5.5"
+  resolved "https://registry.yarnpkg.com/regexpu-core/-/regexpu-core-6.5.5.tgz#f92c826892d4b10e58e7e2df9b2f65e524a9f31e"
+  integrity sha512-NfnTxZioujrDAhcN0V+sBehScLHgt43JdRJzgoWbo+cJ4SxTvbFd4juBAUNfbVJqi+e1HCJhDiUOsSvXpbqy4Q==
+  dependencies:
+    regenerate "^1.5.0"
+    regenerate-unicode-properties "^10.3.0"
+    regjsgen "^0.8.0"
+    regjsparser "^1.0.1"
+    unicode-match-property-ecmascript "^2.0.0"
+    unicode-match-property-value-ecmascript "^2.2.1"
+
 regjsgen@^0.8.0:
   version "0.8.0"
   resolved "https://registry.yarnpkg.com/regjsgen/-/regjsgen-0.8.0.tgz#df23ff26e0c5b300a6470cad160a9d090c3a37ab"
@@ -6410,6 +6524,13 @@ regjsparser@^0.13.0:
   version "0.13.2"
   resolved "https://registry.yarnpkg.com/regjsparser/-/regjsparser-0.13.2.tgz#f654734b5c588b22ba3e21693b30523417180808"
   integrity sha512-NgRBy2Nx/bE+9F27nVHnqcN5HjyLmecqsqx2PJHu3/IEtADD4WuxuXIVExD5PoSDFVrl78dOonfcOe5O+5nbzQ==
+  dependencies:
+    jsesc "~3.1.0"
+
+regjsparser@^1.0.1:
+  version "1.0.1"
+  resolved "https://registry.yarnpkg.com/regjsparser/-/regjsparser-1.0.1.tgz#71e384421861f08be46a5232059c833239fa541b"
+  integrity sha512-ZBYo+KTM71P9fdt2tN1WQKGxx0r0VJ/UrVzBAN/x+gLxU8h+jA5D4Alhc66PkrNk/Ii3wP4rcZ1F3M98qxWnDQ==
   dependencies:
     jsesc "~3.1.0"
 
