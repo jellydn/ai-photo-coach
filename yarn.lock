@@ -6246,10 +6246,10 @@ react-native-sensors@^7.3.6:
   dependencies:
     rxjs ">= 6"
 
-react-native-vision-camera-face-detector@2.0.0-0:
-  version "2.0.0-0"
-  resolved "https://registry.yarnpkg.com/react-native-vision-camera-face-detector/-/react-native-vision-camera-face-detector-2.0.0-0.tgz#5bf45c02368d32e6c7c6fcbb3b4414186d090127"
-  integrity sha512-E6Cl/+zXO/1MjchWOna3lhpReJ15KFWRKdd0ILxtnhogWffAwDizmfJnVnOtN2M3D+zHGnPnJSl0Wgj9PVplmA==
+react-native-vision-camera-face-detector@2.1.1:
+  version "2.1.1"
+  resolved "https://registry.yarnpkg.com/react-native-vision-camera-face-detector/-/react-native-vision-camera-face-detector-2.1.1.tgz#6c4f1b110ce15b935fd2ab1bc54bd837b2810ded"
+  integrity sha512-TcM7RANn+CmSkTVhp46t61P6TqEdGytZ6HNdy5weTT1dAJ95k2e90VS5+PhmejRtl5uBidW4T5+CYkjlFyESdQ==
 
 react-native-vision-camera@5.2.3:
   version "5.2.3"
